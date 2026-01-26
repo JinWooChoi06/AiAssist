@@ -1,5 +1,5 @@
-# AiAssist - Skeleton for an AI Coding Assistant
-AI Coding Agent Skeleton specifically for Python built with Python and Gemini API
+# AiAssist - Basic AI Coding Assistant
+AI Coding Agent specifically for Python built with Python and Gemini API
 
 ## 📦 **Tech Stack**
 - ```Python```
@@ -33,4 +33,5 @@ Testing & Iteration
 Next Steps
 - Enable full file writing/modification.
 - Allow for user and AI loop instead of it being only able to handle single-shot tasks
+
 
