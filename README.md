@@ -34,6 +34,7 @@ Next Steps
 - Enable full file writing/modification.
 - Allow for user and AI loop instead of it being only able to handle single-shot tasks
 
-## Acknowledgements / Credit
+## 💡 **Acknowledgements / Credit**
 This project was inspired by https://www.freecodecamp.org/news/build-an-ai-coding-agent-with-python-and-gemini/  
 Portions of the setup and workflow follow their tutorial for AI coding assistants
+
