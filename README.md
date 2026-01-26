@@ -17,15 +17,20 @@ Here's what you can do with AiAssist
 Planning & Design
 - Decided on the core capabilities for a Python-focused AI coding agent: reading files, exploring directories, executing code, and planning file edits
 - Chose Python for comfortability and Gemini API for AI reasoning
+
 Environment Setup
 - Installed google.genai library and accessed the gemini-2.0-flash-001 model
 - Used a Python virtual environment
+
 Implementation
 - Built file exploration and content reading features first to let the agent understand codebases.
 - Added Python code execution
 - Started planning file writing as a WIP feature for future versions.
+
 Testing & Iteration
 - Made a mock directory with files to ensure behavior
+
 Next Steps
 - Enable full file writing/modification.
 - Allow for user and AI loop instead of it being only able to handle single-shot tasks
+
